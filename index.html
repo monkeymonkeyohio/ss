@@ -1,1 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-us">
 
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Solar Smash</title>
+    <!-- container + canvas always fill the frame, so the site's Fullscreen button (iframe grows) resizes the game -->
+    <style>
+        html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+        #gameContainer { position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: 100% !important; height: 100% !important; }
+        #gameContainer canvas { display: block; width: 100% !important; height: 100% !important; }
+    </style>
+    <script src="Build/UnityLoader.js"></script>
+    <script>
+        var gameInstance = UnityLoader.instantiate("gameContainer", "Build/BuildNewgrounds.json");
+    </script>
+    <meta name="robots" content="noindex, nofollow">
+</head>
+
+<body>
+    <div id="gameContainer"></div>
+</body>
+
+</html>
